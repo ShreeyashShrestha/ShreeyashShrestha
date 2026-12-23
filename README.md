@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Shreeyash Shrestha 👋<br><br>A Passionate Data Professional and a Full-Stack Web Developer.<br>I am a BCS(HONS) student at IIMS College with specialized in Data Science and Data Analysis Coursework.<br>I have completed 4 months of Data Engineering with AI Training at Dlytica Academy.<br><br>Connect with me<br>LinkedIn Profile: https://www.linkedin.com/in/shreeyash-shrestha-169a67367/*<br>Portfolio website: https://www.shreeyashshrestha.com.np/
+Hi, I'm Shreeyash Shrestha 👋<br><br>A Passionate Data Professional and a Full-Stack Web Developer.<br>I am a BCS(HONS) student at IIMS College with specialized in Data Science and Data Analysis Coursework.<br>I have completed 4 months of Data Engineering with AI Training at Dlytica Academy.<br><br>Connect with me<br>Portfolio website: https://www.shreeyashshrestha.com.np/
 
 
 ## 🌐 Socials:
